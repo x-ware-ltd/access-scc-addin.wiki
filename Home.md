@@ -46,13 +46,13 @@ You will need the following to use this:
   * Access to a Subversion repository (private or cloud based)
 
 ### Instructions
-[http://code.google.com/p/access-scc-addin/wiki/Installation How to install the addin]
+[How to install the addin](https://github.com/sfalla/access-scc-addin/wiki/Installation)
 
-[http://code.google.com/p/access-scc-addin/wiki/Usage How to use the addin]
+[How to use the addin](https://github.com/sfalla/access-scc-addin/wiki/Usage)
 
-[http://code.google.com/p/access-scc-addin/wiki/Development How to contribute to the source]
+[How to contribute to the source](https://github.com/sfalla/access-scc-addin/wiki/Development)
 
-[http://code.google.com/p/access-scc-addin/wiki/FAQ Frequently Asked Questions]
+[Frequently Asked Questions](https://github.com/sfalla/access-scc-addin/wiki/FAQ)
 
 
 ### How Can I Contribute?
