@@ -1,4 +1,3 @@
-# Summary
 This project is an Add In to Microsoft Access to allow users to import and export the entire database to a Version Control System such as Subversion.
 
 It was demonstrated at the UK Access Users Group in 2011 and received enough attention to warrant making it an open source project.
