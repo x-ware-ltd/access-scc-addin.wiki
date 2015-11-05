@@ -12,6 +12,9 @@ Unlike the Visual Sourcesafe Addin
 *Stop the press*: As of Access 2013, the SCC layer of Access has been "deprecated". This means if you are already using systems that rely on the MSSCCI layer, such as Visual Sourcesafe, [PushOK SCC plugin](http://www.pushok.com/software/svn.html) or [Unified SCC](http://aigenta.com/products/UnifiedScc.aspx), this will no longer work from Access 2013 onwards.
 
 ### Recent Release History
+0.51
+ * Updated to support version 1.9 of the subversion libraries.
+
 0.50
  * Updated to support export of null data in numeric fields. This issue was introduced when support for international number formats was added.
 
