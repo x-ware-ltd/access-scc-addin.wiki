@@ -63,4 +63,4 @@ The team is comprised of volunteer developers. We are always looking for new con
 
 The current developers have a very rough roadmap of where to go forward, but if you have ideas then just exercise your initiative and commit the changes. The use of SCC on this project allows for full oversight, so if things need to be changed after review, then we can easily do that.
 
-If you are interested in joining the team, send an email to gilbert.bishopwhite@talkjcs.com with your contact info. We look forward to working with you!
+If you are interested in have a look at the Issues, pick an Easy or Good First Task and try to solve it. If you need any help getting started just add a comment. We look forward to working with you!
