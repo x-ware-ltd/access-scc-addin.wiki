@@ -1,4 +1,4 @@
-1. Download the current release.
+1. Download the current `Subversion4MSAccess-x.xx.mda` from [the release page](https://github.com/x-ware-ltd/access-scc-addin/releases).
 2. Rename downloaded file to **Subversion4MSAccess.mda**
 3. Close all open instances of Access.
 4. Create/Open a project in Access.
