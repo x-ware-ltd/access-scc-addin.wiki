@@ -1,4 +1,4 @@
-### Development
+### Building from source
 To build from source, there must be a working copy already installed. Make sure to follow the installation guide before performing the following steps.
 
 1. Check out a copy of the source from svn trunk.
