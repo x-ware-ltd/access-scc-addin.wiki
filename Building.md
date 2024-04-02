@@ -21,7 +21,7 @@ Note: Be sure to uninstall the Add-In from the Add-In manager before editing it 
 
 ### Building using `accessc`
 N.b. accessc is only available for employees of X-Ware Ltd currently.
-You need the latest version of `accessc`, this is currently only available by checking out master.
+You need the latest version of `accessc`, this is currently only available by checking out master, then substituting this for the command below, run from the accessc checkout folder: `poetry run accessc build ..\access-scc-addin\`.
 
 1. Check out a copy of the source from GitHub
 0. Add a file into the repository called `MSAccessProject.config`, with the following contents:
