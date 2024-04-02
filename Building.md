@@ -1,5 +1,7 @@
+To build from source, there must be a copy of the AddIn already installed. Make sure to follow the installation guide before performing the following steps.
+
+
 ### Building from source
-To build from source, there must be a working copy already installed. Make sure to follow the installation guide before performing the following steps.
 
 1. Check out a copy of the source from GitHub
 0. Open Access
@@ -14,5 +16,25 @@ To build from source, there must be a working copy already installed. Make sure 
 8. Close any instances of Access.
 9. Erase previous version from %USERPROFILE%\AppData\Roaming\Microsoft\AddIns.
 10. Follow the installation guide with the new mda.
+
+Note: Be sure to uninstall the Add-In from the Add-In manager before editing it directly.
+
+### Building using `accessc`
+N.b. accessc is only available for employees of X-Ware Ltd currently.
+You need the latest version of `accessc`, this is currently only available by checking out master.
+
+1. Check out a copy of the source from GitHub
+0. Add a file into the repository called `MSAccessProject.config`, with the following contents:
+```
+    [accessc]
+    database_name = AccessSCC
+    database_version = 2002/2003
+```
+3. Open a CMD/Powershell/Terminal to this folder and run `accessc build --clean`
+0. Once the AddIn is built, you will get the build location shown
+0. Change extension of this database to `AccessSCC.mda` so it is recognised as an Add-In.
+0. Close any instances of Access.
+0. Erase previous version from %USERPROFILE%\AppData\Roaming\Microsoft\AddIns.
+0. Follow the installation guide with the new mda.
 
 Note: Be sure to uninstall the Add-In from the Add-In manager before editing it directly.
