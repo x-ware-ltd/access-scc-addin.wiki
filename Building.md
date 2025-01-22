@@ -7,7 +7,7 @@ To build from source, there must be a copy of the AddIn already installed. Make 
 0. Open Access
 0. Go to New > Blank Desktop Database
 0. Click the little folder icon next to File Name
-2. Set file name `AccessSCC.mdb`(was `Subversion4MSAccess.mdb`) (2002-2003 format)
+2. Set file name `AccessSCC.mdb`(was `Subversion4MSAccess.mdb`) (**Ensure you select 2002-2003 format from the dropdown**)
 3. Use the Add-In to import objects from directory containing source
 4. Remove '-svntmp' suffix from forms created incorrectly - a list of which is shown in the results.
 5. This database can then be modified to change the Add-In
